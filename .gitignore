@@ -1,0 +1,8 @@
+node_modules/
+build/
+app/
+.terraform/
+*.tfstate*
+jmeter/results.jtl
+jmeter/report/
+jmeter/jmeter.log
